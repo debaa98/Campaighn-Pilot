@@ -4,13 +4,13 @@ This report covers the single full-dataset run that produced the submitted `outp
 
 ## Run
 
-- Completed (UTC): 2026-12-13T09:24:27+00:00
+- Completed (UTC): 2026-12-13T09:29:04+00:00
 - Requests in the run: **500**
-- Wall clock: 4.2s
+- Wall clock: 2.0s
 - Python: 3.14.0 on Windows
 - Requests file: `marketing_requests.csv` (sha256:bd60db76ca825e5e)
 - Dataset directory: `dataset`
-- Response cache: enabled at C:\Users\Debabrata\hackerrank-orchestrate-december26\.cache\model
+- Response cache: enabled at `.cache/model`
 - Retry policy: up to 4 attempts per call with exponential backoff and jitter
 
 ## Models

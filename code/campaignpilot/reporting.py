@@ -54,9 +54,17 @@ def write_usage_report(
     lines.append(f"- Python: {platform.python_version()} on {platform.system()}")
     lines.append(f"- Requests file: `{requests_csv.name}` (sha256:{_digest(requests_csv)})")
     lines.append(f"- Dataset directory: `{dataset_dir.name}`")
-    lines.append(
-        f"- Response cache: {'enabled at ' + str(args.cache_dir) if getattr(args, 'cache_dir', None) else 'disabled'}"
-    )
+    # Report the cache as a repository-relative path: an absolute one would put
+    # the participant's local account name into a submitted file.
+    cache_dir = getattr(args, "cache_dir", None)
+    if cache_dir:
+        try:
+            shown = Path(cache_dir).resolve().relative_to(Path.cwd().resolve()).as_posix()
+        except ValueError:
+            shown = Path(cache_dir).name
+        lines.append(f"- Response cache: enabled at `{shown}`")
+    else:
+        lines.append("- Response cache: disabled")
     lines.append(f"- Retry policy: up to 4 attempts per call with exponential backoff and jitter")
     lines.append("")
 
