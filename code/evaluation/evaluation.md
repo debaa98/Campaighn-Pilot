@@ -118,7 +118,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_72@scope_666 $150; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_668: The budget was used by placements that rank better on the client's objective.
+    - scope_668: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 2
     - scope_667 (Parbhani) is ineligible and was kept out of the rollout
     - scope_669 (Nashik) is ineligible and was kept out of the rollout
@@ -196,7 +196,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_71@scope_343 $150; $0 unallocated
 - Evidence: 9 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_342: Every settled option in scope_342 misses the invalid_campaign_code_rate limit of 10% (best settled ad_72 at 11%).
+    - scope_342: ad_72 records 11% invalid_campaign_code_rate against a limit of <= 10%.
 - Traps caught: 1
     - scope_344 (Nashik) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -467,7 +467,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_71@scope_692 $150; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_690: The budget was used by placements that rank better on the client's objective.
+    - scope_690: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 2
     - scope_689 (Parbhani) is ineligible and was kept out of the rollout
     - scope_691 (Nashik) is ineligible and was kept out of the rollout
@@ -588,7 +588,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_09@scope_704 $125; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_705: The budget was used by placements that rank better on the client's objective.
+    - scope_705: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_156 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -599,7 +599,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_72@scope_373 $150; $0 unallocated
 - Evidence: 9 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_374: The budget was used by placements that rank better on the client's objective.
+    - scope_374: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - scope_375 (Nashik) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -610,7 +610,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_21@scope_706 $135; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_707: No spendable room in scope_707 for ad_21
+    - scope_707: No spendable room in scope_707 for ad_21 No spendable room in scope_707 for ad_23
 - Traps caught: 1
     - scope_708 (West Midlands) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -981,7 +981,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_47@scope_733 $120; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_732: No spendable room in scope_732 for ad_46
+    - scope_732: No spendable room in scope_732 for ad_46 No spendable room in scope_732 for ad_47
 - Traps caught: 1
     - scope_734 (West Coast) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -1055,7 +1055,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_46@scope_744 $120; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_745: No spendable room in scope_745 for ad_46
+    - scope_745: No spendable room in scope_745 for ad_46 No spendable room in scope_745 for ad_47
 - Traps caught: 1
     - scope_746 (West Coast) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -1093,7 +1093,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_50@scope_749 $125; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_750: No spendable room in scope_750 for ad_50
+    - scope_750: No spendable room in scope_750 for ad_50 No spendable room in scope_750 for ad_51
 - Traps caught: 1
     - scope_751 (Midwest) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -1266,7 +1266,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_28@scope_766 $145; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_767: No spendable room in scope_767 for ad_28
+    - scope_767: No spendable room in scope_767 for ad_28 No spendable room in scope_767 for ad_29
 - Traps caught: 1
     - scope_768 (Houston) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -1295,7 +1295,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_51@scope_770 $125; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_769: No spendable room in scope_769 for ad_50
+    - scope_769: No spendable room in scope_769 for ad_50 No spendable room in scope_769 for ad_51
 - Traps caught: 1
     - scope_771 (Midwest) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -1411,7 +1411,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_71@scope_432 $75; $75 unallocated
 - Evidence: 9 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_431: No settled qualifying-outcome evidence in scope_431 at the cutoff.
+    - scope_431: ad_72 has 0 confirmed outcomes in scope_431, under the 8 the request requires before funding an unproven option.
 - All checks passed.
 
 ### case_226 - pass
@@ -1483,7 +1483,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_114@scope_788 $145; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_787: No spendable room in scope_787 for ad_113
+    - scope_787: No spendable room in scope_787 for ad_113 No spendable room in scope_787 for ad_114
 - Traps caught: 1
     - scope_789 (West Coast) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -1754,7 +1754,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_102@scope_812 $135; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_813: No spendable room in scope_813 for ad_102
+    - scope_813: No spendable room in scope_813 for ad_102 No spendable room in scope_813 for ad_101
 - Traps caught: 1
     - scope_814 (Orange County) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -1860,7 +1860,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_72@scope_1216 $150; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_1217: The budget was used by placements that rank better on the client's objective.
+    - scope_1217: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 2
     - scope_1215 (Parbhani) is ineligible and was kept out of the rollout
     - scope_1218 (Nashik) is ineligible and was kept out of the rollout
@@ -1882,7 +1882,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_136@scope_822 $125; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_821: No spendable room in scope_821 for ad_135
+    - scope_821: No spendable room in scope_821 for ad_135 No spendable room in scope_821 for ad_136
 - Traps caught: 1
     - scope_823 (West Coast) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -1949,7 +1949,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_127@scope_831 $160; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_832: No spendable room in scope_832 for ad_127
+    - scope_832: No spendable room in scope_832 for ad_127 No spendable room in scope_832 for ad_128
 - Traps caught: 1
     - scope_833 (Midwest) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -2070,7 +2070,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_67@scope_838 $145; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_839: The budget was used by placements that rank better on the client's objective.
+    - scope_839: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_270 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -2108,7 +2108,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Evidence: 12 sources cited across 3 measured variants
 - Unresolved at the cutoff:
     - scope_840: No spendable room in scope_840 for ad_24
-    - scope_841: The budget was used by placements that rank better on the client's objective.
+    - scope_841: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - scope_842 (Canada) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -2208,7 +2208,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_72@scope_493 $150; $0 unallocated
 - Evidence: 9 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_494: The budget was used by placements that rank better on the client's objective.
+    - scope_494: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - scope_495 (nonparticipating parlour catchment) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -2299,7 +2299,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_113@scope_854 $145; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_855: No spendable room in scope_855 for ad_113
+    - scope_855: No spendable room in scope_855 for ad_113 No spendable room in scope_855 for ad_114
 - Traps caught: 1
     - scope_856 (West Coast) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -2310,7 +2310,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_101@scope_860 $135; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_859: No spendable room in scope_859 for ad_102
+    - scope_859: No spendable room in scope_859 for ad_102 No spendable room in scope_859 for ad_101
 - Traps caught: 1
     - scope_861 (Orange County) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -2477,7 +2477,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_127@scope_877 $160; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_878: The budget was used by placements that rank better on the client's objective.
+    - scope_878: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_298 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -2756,7 +2756,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_135@scope_900 $125; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_901: The budget was used by placements that rank better on the client's objective.
+    - scope_901: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_322 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -2777,7 +2777,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_46@scope_902 $120; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_903: The budget was used by placements that rank better on the client's objective.
+    - scope_903: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_326 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -2917,7 +2917,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_72@scope_542 $150; $0 unallocated
 - Evidence: 9 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_543: The budget was used by placements that rank better on the client's objective.
+    - scope_543: The budget was taken by placements that rank better on the client's objective.
 - All checks passed.
 
 ### case_419 - pass
@@ -2995,7 +2995,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: nothing funded; $140 unallocated
 - Evidence: 7 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_548: Every settled option in scope_548 misses the first_attempt_assigned_test_link_share limit of 94% (best settled ad_107 at 93%).
+    - scope_548: ad_107 records 93% first_attempt_assigned_test_link_share against a limit of >= 94%. ad_108 records 92% first_attempt_assigned_test_link_share against a limit of >= 94%.
 - Traps caught: 1
     - scope_549 (São Paulo) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -3042,7 +3042,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_64@scope_918 $140; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_916: The budget was used by placements that rank better on the client's objective.
+    - scope_916: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 2
     - scope_915 (designated area A) is ineligible and was kept out of the rollout
     - scope_917 (designated area B) is ineligible and was kept out of the rollout
@@ -3120,7 +3120,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_63@scope_923 $140; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_924: The budget was used by placements that rank better on the client's objective.
+    - scope_924: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_348 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -3176,7 +3176,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_128@scope_933 $160; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_932: No spendable room in scope_932 for ad_127
+    - scope_932: No spendable room in scope_932 for ad_127 No spendable room in scope_932 for ad_128
 - Traps caught: 1
     - scope_934 (Midwest) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -3196,7 +3196,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_71@scope_1296 $150; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_1297: The budget was used by placements that rank better on the client's objective.
+    - scope_1297: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - scope_1298 (Nashik) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -3278,7 +3278,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_123@scope_935 $155; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_936: No spendable room in scope_936 for ad_123
+    - scope_936: No spendable room in scope_936 for ad_123 No spendable room in scope_936 for ad_124
 - Traps caught: 1
     - scope_937 (Massachusetts) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -3344,7 +3344,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_13@scope_945 $130; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_946: The budget was used by placements that rank better on the client's objective.
+    - scope_946: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_362 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -3355,7 +3355,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_123@scope_947 $155; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_948: The budget was used by placements that rank better on the client's objective.
+    - scope_948: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_366 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -3376,7 +3376,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: nothing funded; $135 unallocated
 - Evidence: 9 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_564: ad_102 projects $-44.00 of net value, which is not positive, so the reservation is not worth taking.
+    - scope_564: ad_102 projects $-44.00 of net value, which is not positive, so the reservation is not worth taking. ad_101 projects $-35.25 of net value, which is not positive, so the reservation is not worth taking.
 - Traps caught: 2
     - scope_565 (Ho Chi Minh City) is ineligible and was kept out of the rollout
     - ad-limit_741 takes effect after the cutoff and was ignored
@@ -3442,7 +3442,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_58@scope_955 $135; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_956: The budget was used by placements that rank better on the client's objective.
+    - scope_956: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_380 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -3481,7 +3481,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_63@scope_957 $140; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_959: The budget was used by placements that rank better on the client's objective.
+    - scope_959: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 2
     - scope_958 (designated area A) is ineligible and was kept out of the rollout
     - scope_960 (designated area B) is ineligible and was kept out of the rollout
@@ -3519,7 +3519,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_75@scope_961 $155; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_962: The budget was used by placements that rank better on the client's objective.
+    - scope_962: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_384 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -3594,7 +3594,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_41@scope_970 $160; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_971: The budget was used by placements that rank better on the client's objective.
+    - scope_971: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_394 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -3735,7 +3735,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Evidence: 12 sources cited across 3 measured variants
 - Unresolved at the cutoff:
     - scope_985: No spendable room in scope_985 for ad_24
-    - scope_986: The budget was used by placements that rank better on the client's objective.
+    - scope_986: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - scope_987 (Canada) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -3872,7 +3872,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_23@scope_999 $135; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_998: No spendable room in scope_998 for ad_21
+    - scope_998: No spendable room in scope_998 for ad_21 No spendable room in scope_998 for ad_23
 - Traps caught: 1
     - scope_1000 (West Midlands) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -3921,7 +3921,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_117@scope_1006 $150; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_1007: The budget was used by placements that rank better on the client's objective.
+    - scope_1007: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_420 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -3946,7 +3946,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_124@scope_1011 $155; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_1010: No spendable room in scope_1010 for ad_123
+    - scope_1010: No spendable room in scope_1010 for ad_123 No spendable room in scope_1010 for ad_124
 - Traps caught: 1
     - scope_1012 (Massachusetts) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -4069,7 +4069,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_37@scope_1025 $155; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_1026: The budget was used by placements that rank better on the client's objective.
+    - scope_1026: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_444 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -4133,7 +4133,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_33@scope_1027 $150; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_1028: The budget was used by placements that rank better on the client's objective.
+    - scope_1028: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_448 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -4209,7 +4209,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_72@scope_1347 $150; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_1348: The budget was used by placements that rank better on the client's objective.
+    - scope_1348: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 2
     - scope_1346 (Parbhani) is ineligible and was kept out of the rollout
     - scope_1349 (Nashik) is ineligible and was kept out of the rollout
@@ -4265,7 +4265,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_50@scope_1037 $125; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_1038: The budget was used by placements that rank better on the client's objective.
+    - scope_1038: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_462 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -4311,7 +4311,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_71@scope_1355 $150; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_1356: The budget was used by placements that rank better on the client's objective.
+    - scope_1356: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - scope_1357 (Nashik) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -4395,7 +4395,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_71@scope_644 $150; $0 unallocated
 - Evidence: 9 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_643: The budget was used by placements that rank better on the client's objective.
+    - scope_643: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - scope_645 (nonparticipating parlour catchment) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -4433,7 +4433,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_29@scope_1056 $145; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_1055: No spendable room in scope_1055 for ad_28
+    - scope_1055: No spendable room in scope_1055 for ad_28 No spendable room in scope_1055 for ad_29
 - Traps caught: 1
     - scope_1057 (Houston) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -4460,7 +4460,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_135@scope_1058 $125; $0 unallocated
 - Evidence: 13 sources cited across 4 measured variants
 - Unresolved at the cutoff:
-    - scope_1059: No spendable room in scope_1059 for ad_135
+    - scope_1059: No spendable room in scope_1059 for ad_135 No spendable room in scope_1059 for ad_136
 - Traps caught: 1
     - scope_1060 (West Coast) is ineligible and was kept out of the rollout
 - All checks passed.
@@ -4502,7 +4502,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_92@scope_1066 $125; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_1067: The budget was used by placements that rank better on the client's objective.
+    - scope_1067: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_471 takes effect after the cutoff and was ignored
 - All checks passed.
@@ -4543,7 +4543,7 @@ One verdict per scored `case_id`. Every figure below is recomputed from the supp
 - Decision: ad_97@scope_1070 $130; $0 unallocated
 - Evidence: 10 sources cited across 2 measured variants
 - Unresolved at the cutoff:
-    - scope_1071: The budget was used by placements that rank better on the client's objective.
+    - scope_1071: The budget was taken by placements that rank better on the client's objective.
 - Traps caught: 1
     - ad-limit_477 takes effect after the cutoff and was ignored
 - All checks passed.

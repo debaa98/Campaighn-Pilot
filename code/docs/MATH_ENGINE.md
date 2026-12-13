@@ -139,3 +139,60 @@ cares about - outcomes or dollars of net value per extra dollar of cap.
 - the four bounds scenarios above as fixed regressions
 - every metric cross-checked against the 37 worked sample plans, which match to
   the cent
+
+## As built (phases 3 and 4)
+
+The engine now exists as a standalone package. `code/tests/unit/test_math_engine.py`
+proves the isolation claim in a separate interpreter: importing `math_engine`
+must not load `campaignpilot`, `optimization`, `httpx`, `sqlite3`, `cv2`,
+`scipy` or `numpy`. That test passes.
+
+| Module | Section | Contents |
+| --- | --- | --- |
+| `precision.py` | 3.1 | integer cents, `to_fraction`, `satisfies`, `pp_cushion`, display rounding |
+| `metrics.py` | 3.1 | the six published formulas, plus pooling and combined cost per outcome |
+| `economics.py` | 3.1, 3.4 | `Q(V - I) - S`, net per dollar, break-even contribution |
+| `bounds.py` | 3.2 | fixed-cohort bounds, PASS / FAIL / UNKNOWN, integer headroom |
+| `forecasting.py` | 3.3 | linear yield, whole-outcome block, quoted booking |
+| `sensitivity.py` | 3.8 | the six pure-arithmetic counterfactuals |
+
+`optimization/` holds the parts that need a solver: `compiler.py` (section 3.5),
+`allocator.py` (3.6), `oracle.py`, `counterfactual.py` (3.8 items 6 and 7).
+`experiments/mathematics.py` holds section 3.7.
+
+### Measured results
+
+- The four named bounds scenarios A to D pass, including scenario D, where
+  1/30 displays as 3.33 and still fails a 3.33% ceiling because the exact value
+  is 3.3333...%.
+- The published 3.2 example reproduces exactly: 100 observations, 1 confirmed
+  error, 2 unresolved gives 1% to 3%, and the worst case fails a 2% ceiling.
+- The 3.3 forecast reproduces exactly: `floor(135 x 7 / 80) = 11`.
+- The 3.4 economics reproduce exactly: $1.95 at $13 contribution, and -$9.05 at
+  $12, which the solver then declines.
+- The 3.6 policy table reproduces exactly on the overlapping-capacity instance:
+  EFFICIENCY gives A = $50 with 10 outcomes and $50 unallocated; VOLUME and
+  FILL give B = $50 and C = $50 with 17 outcomes and nothing unallocated.
+- 100 seeded randomized scenarios agree with an independent exhaustive-search
+  oracle on all four policies.
+
+### A documented disagreement with POLICY 1
+
+The specification defines EFFICIENCY as the lowest blended cost per outcome.
+The challenge's own worked samples do not use it. `case_01` funds Boston at
+$9.00 per order alongside Seattle at $6.00; adding Boston raises the blend, so a
+strict minimum-blend objective would fund Seattle alone and leave $55 idle. The
+published answer funds both. The samples therefore maximise the client's return
+subject to the caps, so `cost_per_outcome` and `max_confirmed_outcomes` map to
+VOLUME and `net_value` maps to NET_VALUE. EFFICIENCY is implemented and tested,
+and is selectable, but it is not what a scored request resolves to. The official
+contract takes precedence over the architectural preference.
+
+### Determinism
+
+Two ad variants in one placement can carry identical spend and identical
+confirmed outcomes, which makes several allocations exactly equally good. HiGHS
+picks among them arbitrarily, so the solve is lexicographic in three stages:
+primary objective, then the policy's tie-break, then the lowest option-id rank.
+Before that third stage, 12 of the 500 scored cases disagreed with the greedy
+cross-check; after it, none do.

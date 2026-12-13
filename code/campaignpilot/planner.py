@@ -58,6 +58,7 @@ class Rollout:
     runner_up: Dict[str, Candidate] = field(default_factory=dict)
     ineligible_scopes: List[Scope] = field(default_factory=list)
     notes: List[str] = field(default_factory=list)
+    cross_check_disagreement: bool = False
 
     @property
     def allocated_usd(self) -> float:

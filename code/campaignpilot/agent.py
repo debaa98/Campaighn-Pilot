@@ -25,6 +25,14 @@ from .narrative import (
     sanitize_model_output,
 )
 from .planner import Rollout, build_projection_rollout, build_rollout
+
+try:
+    from optimization.plan import optimize_rollout
+
+    _SOLVER_AVAILABLE = True
+except ImportError:  # scipy absent: the greedy queue still runs
+    optimize_rollout = None  # type: ignore[assignment]
+    _SOLVER_AVAILABLE = False
 from .requirements import Directives, parse_directives
 
 
@@ -68,10 +76,17 @@ def _number(value: float):
 
 
 class CampaignAgent:
-    def __init__(self, data: Dataset, model=None, use_model: bool = True):
+    def __init__(
+        self,
+        data: Dataset,
+        model=None,
+        use_model: bool = True,
+        use_solver: bool = True,
+    ):
         self.data = data
         self.model = model
         self.use_model = use_model and model is not None and getattr(model, "available", False)
+        self.solver_enabled = use_solver and _SOLVER_AVAILABLE
 
     def plan(self, request: Request) -> CasePlan:
         data = self.data
@@ -86,10 +101,33 @@ class CampaignAgent:
         )
 
         # 2. Decide the rollout.
+        #
+        # The reservation path runs first because it fills the projection
+        # fields the compiler reads. The decision itself is then made by the
+        # mixed-integer solver, with the greedy queue running alongside as an
+        # independent second method; any disagreement is recorded on the case.
         if directives.projection_mode:
-            rollout = build_projection_rollout(request, candidates, directives, data)
+            build_projection_rollout(request, candidates, directives, data)
+        if self.solver_enabled:
+            rollout, problem, allocation = optimize_rollout(
+                request, candidates, directives, data
+            )
+            solver_detail = {
+                "policy": allocation.policy.value,
+                "status": allocation.status,
+                "binding_constraints": allocation.binding_constraints,
+                "expected_outcomes": round(float(allocation.expected_outcomes), 4),
+                "net_value_usd": round(float(allocation.net_value_cents) / 100, 2),
+                "options_compiled": len(problem.options),
+                "options_rejected": len(problem.rejections),
+                "cross_check_disagreement": rollout.cross_check_disagreement,
+            }
         else:
-            rollout = build_rollout(request, candidates, directives)
+            if directives.projection_mode:
+                rollout = build_projection_rollout(request, candidates, directives, data)
+            else:
+                rollout = build_rollout(request, candidates, directives)
+            solver_detail = {"policy": "greedy_efficiency_queue", "status": "solver disabled"}
 
         # 3. Inspect the creative.
         reads = campaign_reads(data, request, rollout.reported)
@@ -183,6 +221,7 @@ class CampaignAgent:
                 "unallocated_budget_usd": plan.unallocated_budget_usd,
                 "why_unfunded": rollout.withheld,
                 "notes": rollout.notes,
+                "solver": solver_detail,
             },
             "narrative_source": narrative.get("source", "deterministic"),
             "model_note": model_note,

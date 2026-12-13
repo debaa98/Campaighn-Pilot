@@ -4,9 +4,9 @@ This report covers the single full-dataset run that produced the submitted `outp
 
 ## Run
 
-- Completed (UTC): 2026-12-13T09:29:04+00:00
+- Completed (UTC): 2026-12-13T09:59:51+00:00
 - Requests in the run: **500**
-- Wall clock: 2.0s
+- Wall clock: 17.3s
 - Python: 3.14.0 on Windows
 - Requests file: `marketing_requests.csv` (sha256:bd60db76ca825e5e)
 - Dataset directory: `dataset`
