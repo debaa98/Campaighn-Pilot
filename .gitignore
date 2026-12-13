@@ -27,3 +27,27 @@ venv/
 !.env.example
 code/evaluation/traces/
 /code.zip.previous
+
+# Node and front-end tooling (none in this project today; ignored so a future
+# addition cannot be committed by accident)
+node_modules/
+.npm/
+.yarn/
+.pnp.*
+npm-debug.log*
+yarn-error.log*
+
+# Build outputs
+/dist/
+/build/
+/out/
+*.egg-info/
+.eggs/
+*.so
+*.pyd
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
