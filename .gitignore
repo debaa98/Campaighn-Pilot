@@ -1,0 +1,27 @@
+# Submission artifacts - built fresh, never committed (AGENTS.md)
+/log.txt
+/output.csv
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+/agent-trace/
+/submission-stage/
+
+# Run artifacts
+/runs/
+/.cache/
+code/evaluation/evaluation.md
+code/evaluation/usage_report.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
