@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "campaignpilot-review",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["tools/review_server.py", "--port", "8787"],
+      "port": 8787
+    }
+  ]
+}
