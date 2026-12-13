@@ -26,3 +26,4 @@ venv/
 .env.*
 !.env.example
 code/evaluation/traces/
+/code.zip.previous
