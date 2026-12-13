@@ -1,0 +1,66 @@
+{
+  "case_id": "case_339",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "objective": "net_value",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/barnes-and-noble.md",
+    "client_scopes": [
+      "scope_498",
+      "scope_499"
+    ],
+    "eligible_scopes": [
+      "scope_498"
+    ],
+    "candidates": [
+      "ad_50@scope_498",
+      "ad_51@scope_498"
+    ],
+    "delivery_ids": [
+      "delivery_1072",
+      "delivery_1073"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2223",
+      "outcome-report_2225"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1141",
+      "secondary-report_1142"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_498"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

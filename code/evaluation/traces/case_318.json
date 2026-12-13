@@ -1,0 +1,68 @@
+{
+  "case_id": "case_318",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/apple.md",
+    "client_scopes": [
+      "scope_156",
+      "scope_157"
+    ],
+    "eligible_scopes": [
+      "scope_156"
+    ],
+    "candidates": [
+      "ad_37@scope_156",
+      "ad_154@scope_156"
+    ],
+    "delivery_ids": [
+      "delivery_567",
+      "delivery_568"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1190",
+      "outcome-report_1192"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_658",
+      "secondary-report_659"
+    ],
+    "completed_comparisons": [
+      "ab-test_318"
+    ]
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_154",
+        "scope": {
+          "scope_id": "scope_156"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

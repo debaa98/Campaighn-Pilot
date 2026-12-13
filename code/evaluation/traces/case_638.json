@@ -1,0 +1,71 @@
+{
+  "case_id": "case_638",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/amul.md",
+    "client_scopes": [
+      "scope_1453",
+      "scope_1454"
+    ],
+    "eligible_scopes": [
+      "scope_1453"
+    ],
+    "candidates": [
+      "ad_71@scope_1453",
+      "ad_188@scope_1453"
+    ],
+    "delivery_ids": [
+      "delivery_2468",
+      "delivery_2469",
+      "delivery_2470"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5172",
+      "outcome-report_5174",
+      "outcome-report_5176"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2479",
+      "secondary-report_2480",
+      "secondary-report_2481"
+    ],
+    "completed_comparisons": [
+      "ab-test_638"
+    ]
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1453"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

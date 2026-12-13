@@ -1,0 +1,67 @@
+{
+  "case_id": "case_609",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": 10,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/github.md",
+    "client_scopes": [
+      "scope_646"
+    ],
+    "eligible_scopes": [
+      "scope_646"
+    ],
+    "candidates": [
+      "ad_139@scope_646",
+      "ad_140@scope_646"
+    ],
+    "delivery_ids": [
+      "delivery_1298",
+      "delivery_1299"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2731",
+      "outcome-report_2732"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1367",
+      "secondary-report_1368"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65.0,
+    "why_unfunded": {},
+    "notes": [
+      "The request sets an evidence bar of 10 confirmed outcomes."
+    ]
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

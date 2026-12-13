@@ -1,0 +1,66 @@
+{
+  "case_id": "case_83",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": true,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/renault.md",
+    "client_scopes": [
+      "scope_356",
+      "scope_357"
+    ],
+    "eligible_scopes": [
+      "scope_356"
+    ],
+    "candidates": [
+      "ad_75@scope_356",
+      "ad_76@scope_356"
+    ],
+    "delivery_ids": [
+      "delivery_855",
+      "delivery_856"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1723",
+      "outcome-report_1724"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_924",
+      "secondary-report_925"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

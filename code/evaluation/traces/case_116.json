@@ -1,0 +1,70 @@
+{
+  "case_id": "case_116",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/amul.md",
+    "client_scopes": [
+      "scope_373",
+      "scope_374",
+      "scope_375"
+    ],
+    "eligible_scopes": [
+      "scope_373",
+      "scope_374"
+    ],
+    "candidates": [
+      "ad_72@scope_373",
+      "ad_71@scope_374"
+    ],
+    "delivery_ids": [
+      "delivery_882",
+      "delivery_883"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1785",
+      "outcome-report_1787"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_951",
+      "secondary-report_952"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_373"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {
+      "scope_374": "The budget was used by placements that rank better on the client's objective."
+    },
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

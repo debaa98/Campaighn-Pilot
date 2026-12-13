@@ -1,0 +1,77 @@
+{
+  "case_id": "case_519",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": true,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/postman.md",
+    "client_scopes": [
+      "scope_984",
+      "scope_985",
+      "scope_986",
+      "scope_987"
+    ],
+    "eligible_scopes": [
+      "scope_984",
+      "scope_985",
+      "scope_986"
+    ],
+    "candidates": [
+      "ad_24@scope_984",
+      "ad_24@scope_985",
+      "ad_25@scope_986"
+    ],
+    "delivery_ids": [
+      "delivery_1814",
+      "delivery_1815",
+      "delivery_1816"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3811",
+      "outcome-report_3813",
+      "outcome-report_3815"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1883",
+      "secondary-report_1884",
+      "secondary-report_1885"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_984"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {
+      "scope_985": "No spendable room in scope_985 for ad_24",
+      "scope_986": "The budget was used by placements that rank better on the client's objective."
+    },
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "case_424",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/nvidia.md",
+    "client_scopes": [
+      "scope_165",
+      "scope_166"
+    ],
+    "eligible_scopes": [
+      "scope_165"
+    ],
+    "candidates": [
+      "ad_46@scope_165",
+      "ad_157@scope_165"
+    ],
+    "delivery_ids": [
+      "delivery_581",
+      "delivery_582"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1218",
+      "outcome-report_1220"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_672",
+      "secondary-report_673"
+    ],
+    "completed_comparisons": [
+      "ab-test_424"
+    ]
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

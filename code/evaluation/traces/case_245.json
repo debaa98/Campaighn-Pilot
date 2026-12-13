@@ -1,0 +1,68 @@
+{
+  "case_id": "case_245",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "objective": "net_value",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": true,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/dailyobjects.md",
+    "client_scopes": [
+      "scope_449",
+      "scope_450"
+    ],
+    "eligible_scopes": [
+      "scope_449"
+    ],
+    "candidates": [
+      "ad_33@scope_449",
+      "ad_34@scope_449"
+    ],
+    "delivery_ids": [
+      "delivery_997",
+      "delivery_998"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_2051",
+      "outcome-report_2052"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1066",
+      "secondary-report_1067"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_449"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {},
+    "notes": [
+      "The reservations are full-budget alternatives, so at most one is taken and the money stays unallocated unless a projection is positive."
+    ]
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

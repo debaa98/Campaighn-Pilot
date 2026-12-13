@@ -1,0 +1,78 @@
+{
+  "case_id": "case_533",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": true,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/samsung.md",
+    "client_scopes": [
+      "scope_1442",
+      "scope_1443"
+    ],
+    "eligible_scopes": [
+      "scope_1442",
+      "scope_1443"
+    ],
+    "candidates": [
+      "ad_41@scope_1442",
+      "ad_45@scope_1442",
+      "ad_42@scope_1443"
+    ],
+    "delivery_ids": [
+      "delivery_2451",
+      "delivery_2452",
+      "delivery_2453"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5138",
+      "outcome-report_5140",
+      "outcome-report_5142"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2462",
+      "secondary-report_2463",
+      "secondary-report_2464"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1443"
+        },
+        "allocation_usd": 90
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

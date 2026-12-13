@@ -1,0 +1,69 @@
+{
+  "case_id": "case_436",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/red-bull.md",
+    "client_scopes": [
+      "scope_919",
+      "scope_920"
+    ],
+    "eligible_scopes": [
+      "scope_919",
+      "scope_920"
+    ],
+    "candidates": [
+      "ad_67@scope_919",
+      "ad_68@scope_920"
+    ],
+    "delivery_ids": [
+      "delivery_1720",
+      "delivery_1721"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3615",
+      "outcome-report_3617"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1789",
+      "secondary-report_1790"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_920"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "why_unfunded": {
+      "scope_919": "No spendable room in scope_919 for ad_67 (Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred.)"
+    },
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

@@ -11,8 +11,21 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional
 
-from .metrics import CONFIRMED, PENDING, UNAVAILABLE, Candidate, round2
+from .metrics import (
+    CONFIRMED,
+    PENDING,
+    PROJECTED,
+    UNAVAILABLE,
+    Candidate,
+    MetricValue,
+    round2,
+)
 from .model import Request, Scope
+from .requirements import (
+    Directives,
+    parse_contribution_terms,
+    project_outcomes,
+)
 
 
 @dataclass
@@ -103,8 +116,13 @@ def _sort_key(request: Request, candidate: Candidate):
     )
 
 
-def build_rollout(request: Request, candidates: List[Candidate]) -> Rollout:
+def build_rollout(
+    request: Request,
+    candidates: List[Candidate],
+    directives: Optional[Directives] = None,
+) -> Rollout:
     """Fund the best settled, compliant variant in each eligible placement."""
+    directives = directives or Directives()
     rollout = Rollout()
     rollout.considered = list(candidates)
     rollout.reported = [c for c in candidates if c.scope.is_eligible]
@@ -112,6 +130,22 @@ def build_rollout(request: Request, candidates: List[Candidate]) -> Rollout:
         {c.scope.scope_id: c.scope for c in candidates if not c.scope.is_eligible}.values(),
         key=lambda s: s.scope_id,
     )
+
+    # An explicit evidence bar in the request keeps thin cohorts unfunded.
+    bar = directives.min_confirmed_outcomes
+    if bar is not None:
+        for candidate in rollout.reported:
+            outcomes = candidate.qualifying_outcomes
+            if candidate.blocked_reason is None and (outcomes is None or outcomes < bar):
+                candidate.blocked_reason = (
+                    f"{candidate.ad.ad_id} has "
+                    f"{0 if outcomes is None else outcomes} confirmed outcomes in "
+                    f"{candidate.scope.scope_id}, under the {bar} the request "
+                    f"requires before funding an unproven option."
+                )
+        rollout.notes.append(
+            f"The request sets an evidence bar of {bar} confirmed outcomes."
+        )
 
     by_scope: Dict[str, List[Candidate]] = {}
     for candidate in rollout.reported:
@@ -247,3 +281,115 @@ def _fmt(value: Optional[float]) -> str:
     if value is None:
         return "n/a"
     return f"{value:g}"
+
+
+def build_projection_rollout(
+    request: Request,
+    candidates: List[Candidate],
+    directives: Directives,
+    data,
+) -> Rollout:
+    """Full-budget reservations judged on projected net contribution.
+
+    These requests state their own arithmetic: project whole qualifying
+    outcomes by multiplying the reservation price by historical outcomes per
+    historical ad dollar and rounding down, take the signed contribution per
+    qualifying order from the terms in force at the cutoff, subtract the
+    per-order incentive, then subtract the reservation price. At most one
+    reservation is taken, and only when its projected net value is positive.
+    """
+    rollout = Rollout()
+    rollout.considered = list(candidates)
+    rollout.reported = [c for c in candidates if c.scope.is_eligible]
+    rollout.ineligible_scopes = sorted(
+        {c.scope.scope_id: c.scope for c in candidates if not c.scope.is_eligible}.values(),
+        key=lambda s: s.scope_id,
+    )
+    rollout.notes.append(
+        "The reservations are full-budget alternatives, so at most one is taken "
+        "and the money stays unallocated unless a projection is positive."
+    )
+
+    incentive = request.incentive_cost_usd or 0.0
+    priced: List[Candidate] = []
+
+    for candidate in rollout.reported:
+        limit = candidate.ad_limit
+        contribution = parse_contribution_terms(limit.reason if limit else "")
+        price = limit.max_spend_usd if limit else None
+        if price is None:
+            price = candidate.scope.max_spend_usd
+        if price is None:
+            price = float(request.budget_usd)
+        price = min(float(price), float(request.budget_usd))
+
+        projected = project_outcomes(price, candidate.qualifying_outcomes, candidate.spend_usd)
+        candidate.reservation_price_usd = price
+        candidate.projected_outcomes = projected
+        candidate.contribution_per_outcome_usd = contribution
+
+        if contribution is None or projected is None:
+            candidate.primary = MetricValue(
+                name="net_value", unit="USD", value=None, status=UNAVAILABLE
+            )
+            candidate.blocked_reason = (
+                f"No signed contribution terms in force at the cutoff for "
+                f"{candidate.ad.ad_id} in {candidate.scope.scope_id}."
+            )
+            continue
+
+        net = round2(projected * (contribution - incentive) - price)
+        candidate.primary = MetricValue(
+            name="net_value", unit="USD", value=net, status=PROJECTED
+        )
+        if candidate.secondary is None or candidate.secondary.meets_limit is not True:
+            candidate.blocked_reason = (
+                f"The settled {request.secondary_metric} for {candidate.ad.ad_id} does "
+                f"not clear the limit."
+            )
+            continue
+        if net is None or net <= 0:
+            candidate.blocked_reason = (
+                f"{candidate.ad.ad_id} projects {_fmt_money(net)} of net value, which "
+                f"is not positive, so the reservation is not worth taking."
+            )
+            continue
+        priced.append(candidate)
+
+    if not priced:
+        for scope_id in {c.scope.scope_id for c in rollout.reported}:
+            scope_candidates = [c for c in rollout.reported if c.scope.scope_id == scope_id]
+            blocked = next((c.blocked_reason for c in scope_candidates if c.blocked_reason), None)
+            rollout.withheld[scope_id] = blocked or "No reservation projects positive net value."
+        rollout.unallocated_budget_usd = round2(float(request.budget_usd)) or 0.0
+        return rollout
+
+    priced.sort(key=lambda c: (-(c.primary.value or 0.0), c.ad.ad_id))
+    winner = priced[0]
+    if len(priced) > 1:
+        rollout.runner_up[winner.scope.scope_id] = priced[1]
+    else:
+        others = [c for c in rollout.reported if c is not winner]
+        if others:
+            rollout.runner_up[winner.scope.scope_id] = others[0]
+
+    amount = min(float(winner.reservation_price_usd or 0.0), float(request.budget_usd))
+    amount = float(int(amount)) if amount >= 1 else round2(amount) or 0.0
+    rollout.allocations.append(
+        Allocation(
+            ad_variant_id=winner.ad.ad_id,
+            scope_id=winner.scope.scope_id,
+            allocation_usd=amount,
+            cap_usd=winner.cap_usd,
+            cap_reason=winner.cap_reason,
+            candidate=winner,
+        )
+    )
+    rollout.unallocated_budget_usd = round2(float(request.budget_usd) - amount) or 0.0
+    return rollout
+
+
+def _fmt_money(value: Optional[float]) -> str:
+    if value is None:
+        return "no"
+    return f"${value:,.2f}"

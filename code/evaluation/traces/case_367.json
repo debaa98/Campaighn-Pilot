@@ -1,0 +1,69 @@
+{
+  "case_id": "case_367",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-03",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/starbucks.md",
+    "client_scopes": [
+      "scope_879",
+      "scope_880"
+    ],
+    "eligible_scopes": [
+      "scope_879",
+      "scope_880"
+    ],
+    "candidates": [
+      "ad_13@scope_879",
+      "ad_12@scope_880"
+    ],
+    "delivery_ids": [
+      "delivery_1664",
+      "delivery_1665"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3499",
+      "outcome-report_3501"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1733",
+      "secondary-report_1734"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65.0,
+    "why_unfunded": {
+      "scope_879": "No spendable room in scope_879 for ad_13 (Updated operations approval for participating store pickup slots. Availability is local and cannot be transferred.)"
+    },
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

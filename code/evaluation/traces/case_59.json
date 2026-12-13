@@ -1,0 +1,68 @@
+{
+  "case_id": "case_59",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "objective": "net_value",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": true,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/chagee.md",
+    "client_scopes": [
+      "scope_340",
+      "scope_341"
+    ],
+    "eligible_scopes": [
+      "scope_340"
+    ],
+    "candidates": [
+      "ad_102@scope_340",
+      "ad_101@scope_340"
+    ],
+    "delivery_ids": [
+      "delivery_831",
+      "delivery_832"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1666",
+      "outcome-report_1668"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_900",
+      "secondary-report_901"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {},
+    "notes": [
+      "The reservations are full-budget alternatives, so at most one is taken and the money stays unallocated unless a projection is positive."
+    ]
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

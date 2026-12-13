@@ -1,0 +1,74 @@
+{
+  "case_id": "case_523",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": true,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/flipkart.md",
+    "client_scopes": [
+      "scope_1439",
+      "scope_1440"
+    ],
+    "eligible_scopes": [
+      "scope_1439",
+      "scope_1440"
+    ],
+    "candidates": [
+      "ad_85@scope_1439",
+      "ad_86@scope_1440"
+    ],
+    "delivery_ids": [
+      "delivery_2447",
+      "delivery_2448"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_5130",
+      "outcome-report_5132"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2458",
+      "secondary-report_2459"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

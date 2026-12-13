@@ -1,0 +1,78 @@
+{
+  "case_id": "case_605",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/red-bull.md",
+    "client_scopes": [
+      "scope_1053",
+      "scope_1054"
+    ],
+    "eligible_scopes": [
+      "scope_1053",
+      "scope_1054"
+    ],
+    "candidates": [
+      "ad_67@scope_1053",
+      "ad_68@scope_1053",
+      "ad_68@scope_1054"
+    ],
+    "delivery_ids": [
+      "delivery_1917",
+      "delivery_1918",
+      "delivery_1919"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4030",
+      "outcome-report_4032",
+      "outcome-report_4034"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1986",
+      "secondary-report_1987",
+      "secondary-report_1988"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1054"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 38.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

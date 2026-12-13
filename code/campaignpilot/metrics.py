@@ -102,6 +102,10 @@ class Candidate:
     cap_usd: float = 0.0
     cap_reason: str = ""
     blocked_reason: Optional[str] = None
+    # Forward-projection bookings (requests that reserve a full-budget block)
+    reservation_price_usd: Optional[float] = None
+    projected_outcomes: Optional[int] = None
+    contribution_per_outcome_usd: Optional[float] = None
 
     @property
     def key(self) -> tuple:

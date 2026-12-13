@@ -1,0 +1,78 @@
+{
+  "case_id": "case_122",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": 27.0,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": 54.0,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": true,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": true
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/chagee.md",
+    "client_scopes": [
+      "scope_325",
+      "scope_326"
+    ],
+    "eligible_scopes": [
+      "scope_325",
+      "scope_326"
+    ],
+    "candidates": [
+      "ad_102@scope_325",
+      "ad_101@scope_325",
+      "ad_101@scope_326"
+    ],
+    "delivery_ids": [
+      "delivery_807",
+      "delivery_808",
+      "delivery_809"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1613",
+      "outcome-report_1615",
+      "outcome-report_1617"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_876",
+      "secondary-report_877",
+      "secondary-report_878"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "allocation_usd": 68
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "allocation_usd": 71
+      }
+    ],
+    "unallocated_budget_usd": 37.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

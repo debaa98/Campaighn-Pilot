@@ -1,0 +1,78 @@
+{
+  "case_id": "case_258",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-22",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/stripe.md",
+    "client_scopes": [
+      "scope_802",
+      "scope_803"
+    ],
+    "eligible_scopes": [
+      "scope_802",
+      "scope_803"
+    ],
+    "candidates": [
+      "ad_107@scope_802",
+      "ad_108@scope_802",
+      "ad_108@scope_803"
+    ],
+    "delivery_ids": [
+      "delivery_1548",
+      "delivery_1549",
+      "delivery_1550"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3255",
+      "outcome-report_3257",
+      "outcome-report_3259"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1617",
+      "secondary-report_1618",
+      "secondary-report_1619"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_802"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_803"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

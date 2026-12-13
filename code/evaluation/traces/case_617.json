@@ -1,0 +1,69 @@
+{
+  "case_id": "case_617",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/nike.md",
+    "client_scopes": [
+      "scope_1066",
+      "scope_1067"
+    ],
+    "eligible_scopes": [
+      "scope_1066",
+      "scope_1067"
+    ],
+    "candidates": [
+      "ad_92@scope_1066",
+      "ad_93@scope_1067"
+    ],
+    "delivery_ids": [
+      "delivery_1940",
+      "delivery_1941"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_4078",
+      "outcome-report_4080"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_2009",
+      "secondary-report_2010"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1066"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {
+      "scope_1067": "The budget was used by placements that rank better on the client's objective."
+    },
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

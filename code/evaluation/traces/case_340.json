@@ -1,0 +1,78 @@
+{
+  "case_id": "case_340",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": true,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/lovable.md",
+    "client_scopes": [
+      "scope_854",
+      "scope_855",
+      "scope_856"
+    ],
+    "eligible_scopes": [
+      "scope_854",
+      "scope_855"
+    ],
+    "candidates": [
+      "ad_113@scope_854",
+      "ad_114@scope_854",
+      "ad_113@scope_855",
+      "ad_114@scope_855"
+    ],
+    "delivery_ids": [
+      "delivery_1621",
+      "delivery_1622",
+      "delivery_1623",
+      "delivery_1624"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3410",
+      "outcome-report_3412",
+      "outcome-report_3414",
+      "outcome-report_3416"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1690",
+      "secondary-report_1691",
+      "secondary-report_1692",
+      "secondary-report_1693"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_854"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "why_unfunded": {
+      "scope_855": "No spendable room in scope_855 for ad_113"
+    },
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "case_557",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "objective": "net_value",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/barnes-and-noble.md",
+    "client_scopes": [
+      "scope_1017",
+      "scope_1018"
+    ],
+    "eligible_scopes": [
+      "scope_1017",
+      "scope_1018"
+    ],
+    "candidates": [
+      "ad_50@scope_1017",
+      "ad_51@scope_1018"
+    ],
+    "delivery_ids": [
+      "delivery_1864",
+      "delivery_1865"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3919",
+      "outcome-report_3921"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1933",
+      "secondary-report_1934"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "why_unfunded": {
+      "scope_1017": "No spendable room in scope_1017 for ad_50 (Updated operations approval for playset SKU stock before the gift-delivery promise. Availability is local and cannot be transferred.)"
+    },
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

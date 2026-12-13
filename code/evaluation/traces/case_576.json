@@ -1,0 +1,69 @@
+{
+  "case_id": "case_576",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": null,
+    "test_setup_fee_usd": null,
+    "estimated_test_cost_usd": null,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": false,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": false
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/fanout.md",
+    "client_scopes": [
+      "scope_1031",
+      "scope_1032"
+    ],
+    "eligible_scopes": [
+      "scope_1031",
+      "scope_1032"
+    ],
+    "candidates": [
+      "ad_58@scope_1031",
+      "ad_61@scope_1032"
+    ],
+    "delivery_ids": [
+      "delivery_1880",
+      "delivery_1881"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_3953",
+      "outcome-report_3955"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_1949",
+      "secondary-report_1950"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68.0,
+    "why_unfunded": {
+      "scope_1031": "No spendable room in scope_1031 for ad_58 (Updated operations approval for workspaces that can connect both assigned test channels. Availability is local and cannot be transferred.)"
+    },
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}

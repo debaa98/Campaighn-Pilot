@@ -1,0 +1,78 @@
+{
+  "case_id": "case_153",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "objective": "cost_per_outcome",
+  "directives": {
+    "min_confirmed_outcomes": null,
+    "projection_mode": false,
+    "per_ad_value_usd": {},
+    "test_media_per_arm_usd": 24.0,
+    "test_setup_fee_usd": 12.0,
+    "estimated_test_cost_usd": 60.0,
+    "test_result_due": null,
+    "wants_completed_comparison": false,
+    "wants_proposed_test": true,
+    "wants_creative_reference": false,
+    "wants_peer_idea": false,
+    "wants_new_creative_brief": false,
+    "wants_breakdown_explanation": false,
+    "warns_misleading_report": false,
+    "wants_test_feasibility": true
+  },
+  "retrieved": {
+    "brief": "campaign_briefs/ramp.md",
+    "client_scopes": [
+      "scope_309",
+      "scope_310"
+    ],
+    "eligible_scopes": [
+      "scope_309",
+      "scope_310"
+    ],
+    "candidates": [
+      "ad_54@scope_309",
+      "ad_55@scope_309",
+      "ad_55@scope_310"
+    ],
+    "delivery_ids": [
+      "delivery_783",
+      "delivery_784",
+      "delivery_785"
+    ],
+    "outcome_report_ids": [
+      "outcome-report_1565",
+      "outcome-report_1567",
+      "outcome-report_1569"
+    ],
+    "secondary_report_ids": [
+      "secondary-report_852",
+      "secondary-report_853",
+      "secondary-report_854"
+    ],
+    "completed_comparisons": []
+  },
+  "decision": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "allocation_usd": 73
+      }
+    ],
+    "unallocated_budget_usd": 43.0,
+    "why_unfunded": {},
+    "notes": []
+  },
+  "narrative_source": "deterministic",
+  "model_note": null
+}
